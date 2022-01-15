@@ -6,7 +6,7 @@ Go ahead and forget the old adage about brushing your hair 100 strokes a day. Ov
 
 If you are going to be swimming in a chlorinated pool, you should make sure you wear a cap when swimming to protect it. If you do not have a cap, make sure you wash and condition your hair as soon as possible, afterwards, in order to protect it from the damage that chlorine causes.
 
-Never brush wet hair. Wet hair is delicate and easily breaks when brushed. Let your hair dry before you brush it. Visit here https //healthowl.de/
+Never brush wet hair. Wet hair is delicate and easily breaks when brushed. Let your hair dry before you brush it. Visit here [https //healthowl.de/](https //healthowl.de/)
 
 For minimizing breakage, be sure that your hair is completely wet prior to applying shampoo. Don't use any more than about a quarter-size dollop. Then proceed to rub the shampoo in between your palms to start with. Be sure to lather up for no more than 30 seconds or so.
 
