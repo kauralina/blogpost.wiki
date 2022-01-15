@@ -1,3 +1,4 @@
+![https://i.ibb.co/kG23WHf/dg.png](https://i.ibb.co/kG23WHf/dg.png)
 Welcome to the blogpost wiki!
 One of the first things you notices about a person is their hair. This is why, it is so important that you know how to keep it in good shape. If you wants to know how? The following article will teach you all you need to know about caring for your hair.
 
@@ -14,6 +15,3 @@ Drink more water! Your hair needs water to thrive especially during the winter m
 The idea that frequent haircuts cause your hair to grow more quickly is untrue. Human hair grows about one half-inch per month, regardless of how often you cut it. Although, during the summer hair does tent to grow a bit faster, or if you are taking biotin supplements, but mostly it's hormones which control growth, not how often you cut it. Trims get rid of split ends and can make hair look better though.
 
 As was mentioned in the start of this article, your hair is one of the main features on your body. People notice is when they meet you. Even if you never knew how to care for your hair before, you do now. Seeing as you have read the advice in the above article.
-
-
-![https://i.ibb.co/kG23WHf/dg.png](https://i.ibb.co/kG23WHf/dg.png)
